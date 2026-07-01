@@ -168,7 +168,7 @@ ORDER BY 2;
 
 ## Why This Project Matters
 
-This isn't a toy dataset exercise. It's a structural simulation of how any multi-location catalog or inventory business operates: branches, staff, catalog items, customers, and transactions. The same query patterns used here (overdue tracking, branch performance rollups, category-level revenue, employee productivity ranking) map directly onto retail, e-commerce, and marketplace operations where inventory, transactions, and customer activity all need to be monitored and reported on.
+This project is a structural simulation of how any multi-location catalog or inventory business operates: branches, staff, catalog items, customers, and transactions. The same query patterns used here (overdue tracking, branch performance rollups, category-level revenue, employee productivity ranking) map directly onto retail, e-commerce, and marketplace operations where inventory, transactions, and customer activity all need to be monitored and reported on.
 
 ---
 
